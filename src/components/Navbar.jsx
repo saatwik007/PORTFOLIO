@@ -16,7 +16,7 @@ const Navbar = () => {
         <header className={`navbar ${scrolled ? 'scrolled' : 'not-scrolled'}`}>
             <div className='inner'>
                 <a href='#hero' className='logo'>
-                    Vivek's Portfolio
+                    Saatwik's Portfolio
                 </a>
                 <nav className='desktop'>
                     <ul>
